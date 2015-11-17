@@ -10,7 +10,7 @@ Taking an element just by chance and checking whether is was already consumed wo
 
 # The approach
 
-We are using a bit number theorie that is central to modern cryptography, _safe primes_. A safe prime is a prime p of form _2q + 1_ where q is a prime as well. Refer to <a href="https://oeis.org/A005385">Safe Primes for a list up to 2903. Thanks to safe primes we can have a multiplicative group Z of order p, where we can obtain a generator element that generates a subgroup of order q. Since subgroups are non-redundant, we got our pseudorandom set of size q.
+We are using a bit number theorie that is central to modern cryptography, _safe primes_. A safe prime is a prime p of form _2q + 1_ where q is a prime as well. Refer to <a href="https://oeis.org/A005385">Safe Primes</a> for a list up to 2903. Thanks to safe primes we can have a multiplicative group Z of order p, where we can obtain a generator element that generates a subgroup of order q. Since subgroups are non-redundant, we got our pseudorandom set of size q.
 
 In order to have a normalized set ranging from 0 .. q - 1 rather than from 1 .. p - 1 we have to normalize a bit.
 To obtain a sample in our symbol system, we just pick an element from the subgroup by index, rebase it to the size of the symbol set and output the symbols as per the rebased digits.
